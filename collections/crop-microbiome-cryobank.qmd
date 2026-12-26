@@ -1,0 +1,34 @@
+---
+title: UK Crop Microbiome Cryobank
+description: Frozen soil and root-zone samples from six crops grown in nine UK soils.
+holder: CABI, with Rothamsted Research and partners
+place: CABI
+url: https://agmicrobiomebase.org/data/
+group: Specialist collection
+areas:
+- England
+- Scotland
+sites: 'Nine agricultural soils: Angus, the Borders, Yorkshire, Shropshire, Hertfordshire,
+  Bedfordshire and Buckinghamshire.'
+samples: 270 crop and soil samples, and 45 bulk soil controls.
+kept:
+- Frozen
+material: Cryopreserved between −175 and −190 °C.
+access: No request procedure was found. The project paper says a small charge will cover supply
+  costs.
+contact:
+  name: Dr Tim Mauchline, Rothamsted Research
+  note: No direct email address is given on the project news page.
+linked:
+- text: AgMicrobiomeBase
+  url: https://agmicrobiomebase.org/data/
+sources:
+- text: Crop microbiome bank opens for business, Rothamsted
+  url: https://www.rothamsted.ac.uk/news/crop-microbiome-bank-opens-business
+- text: AgMicrobiomeBase data paper
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12372229/
+- text: Cryobank project paper (2023)
+  url: https://cabiagbio.biomedcentral.com/articles/10.1186/s43170-023-00190-2
+checked: '2026-12-26'
+status: Published source
+---

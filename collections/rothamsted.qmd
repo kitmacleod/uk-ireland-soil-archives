@@ -1,0 +1,39 @@
+---
+title: Rothamsted Sample Archive
+description: Soils and crops kept from the long-term experiments since 1843.
+holder: Rothamsted Research
+place: Harpenden, Hertfordshire
+url: https://era.rothamsted.ac.uk/asset/rsa
+group: Main archive
+areas:
+- England
+periods:
+- from: 1843
+  to: present
+  label: Long-term experiments
+sites: Rothamsted, Woburn (Bedfordshire) and Saxmundham (Suffolk).
+samples: Over 300,000 in total, including crops, manures and fertilisers. About 200 soils
+  are added each year.
+depth: Mostly topsoil, generally 0–23 cm. Some subsoils to about 200 cm.
+kept:
+- Dried
+material: Soils are air-dried and usually stored sieved or finely ground.
+access: Requests start with a sample request form and are managed by the Farm and Field Experiments
+  Committee. Working with a Rothamsted collaborator is preferred. A completed form does not
+  guarantee access, because the material is finite.
+contact:
+  name: Dr Andy Gregory
+  email: andy.gregory@rothamsted.ac.uk
+  note: For data questions, contact the e-RA curators at era@rothamsted.ac.uk.
+linked:
+- text: Electronic Rothamsted Archive (e-RA)
+  url: https://era.rothamsted.ac.uk/
+sources:
+- text: Rothamsted Sample Archive, e-RA
+  url: https://era.rothamsted.ac.uk/asset/rsa
+- text: Rothamsted Sample Archive, Rothamsted Research
+  url: https://www.rothamsted.ac.uk/facilities-and-resources/rothamsted-sample-archive
+checked: '2026-12-26'
+status: Published source
+notes: The archive also holds several thousand soils collected worldwide in the 1920s to 1950s.
+---

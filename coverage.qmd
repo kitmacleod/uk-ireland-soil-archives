@@ -1,0 +1,18 @@
+---
+title: "Coverage"
+description: "When and where each collection was sampled."
+---
+
+## By year
+
+Bars show the years when soil was sampled. They do not show how much soil is left. Collections without published dates are not included.
+
+::: {.generated table="timeline"}
+:::
+
+## By area
+
+"Yes" means that the collection includes sites in that area. It does not mean even cover. Two worldwide collections, at [WOSSAC](collections/wossac.qmd) and [ISRIC](collections/isric.qmd), do not list what they hold from the UK or Ireland.
+
+::: {.generated table="matrix"}
+:::

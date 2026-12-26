@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render: python3 _tools/build.py
+  post-render: python3 _tools/finish.py
+  render:
+    - "*.qmd"
+    - "collections/*.qmd"
+  resources:
+    - collections.csv
+    - assets/finder.js
+    - assets/fonts/*
+
+website:
+  title: "UK and Ireland soil archives"
+  description: "Who holds physical soil samples from the UK and Ireland, what they cover, and how to ask for them."
+  site-url: https://kitmacleod.github.io/uk-ireland-soil-archives
+  favicon: assets/favicon.svg
+  search: false
+  navbar:
+    title: "UK and Ireland soil archives"
+    right:
+      - text: Collections
+        href: index.qmd
+      - text: Coverage
+        href: coverage.qmd
+      - text: Requesting samples
+        href: requesting.qmd
+      - text: Gaps and leads
+        href: gaps.qmd
+      - text: About
+        href: about.qmd
+
+format:
+  html:
+    theme: [cosmo, assets/theme.scss]
+    lang: en-GB
+    css: assets/fonts.css
+    toc: false
+    anchor-sections: false
+    include-after-body: assets/footer.html
+
+filters:
+  - _tools/record.lua

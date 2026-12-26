@@ -1,0 +1,46 @@
+---
+title: LUCAS Soil Archive
+description: Topsoils from the European land survey, including UK sites up to 2018.
+holder: European Commission Joint Research Centre
+place: Ispra, Italy
+url: https://esdac.jrc.ec.europa.eu/projects/lucas
+group: Overseas archive
+areas:
+- England
+- Scotland
+- Wales
+- Northern Ireland
+- Ireland
+periods:
+- from: 2009
+  to: 2009
+  label: First survey
+- from: 2015
+  to: 2015
+  label: Second survey
+- from: 2018
+  to: 2018
+  label: Third survey
+dates_note: A 2022 survey also took place. The UK was included up to 2018.
+samples: 'UK: 942 in 2009, 744 in 2015 and 513 in 2018. Ireland: 233, 197 and 143.'
+depth: 0–20 cm.
+kept:
+- Dried
+- Frozen
+access: Applicants complete a request form.
+request_form: https://esdac.jrc.ec.europa.eu/public_path//docs/Request_LUCAS_Archive.docx
+contact:
+  name: European Soil Data Centre
+  email: ec-esdac@ec.europa.eu
+linked:
+- text: LUCAS 2018 topsoil data
+  url: https://esdac.jrc.ec.europa.eu/content/lucas-2018-topsoil-data
+sources:
+- text: LUCAS soil, European Soil Data Centre
+  url: https://esdac.jrc.ec.europa.eu/projects/lucas
+- text: Overview of national soil monitoring schemes, December 2024
+  url: https://www.sustainablesoils.org/wp/wp-content/uploads/2025/09/Overview-of-National-Soil-Monitoring-Schemes-Dec24.pdf
+checked: '2026-12-26'
+status: Published source
+notes: Sample counts are for the surveys. They may differ from the amount still in store.
+---

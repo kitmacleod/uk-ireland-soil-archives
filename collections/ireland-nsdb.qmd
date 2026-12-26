@@ -1,0 +1,43 @@
+---
+title: National Soil Database archive
+description: Dried topsoils and soil DNA from a national grid survey of Ireland.
+holder: Teagasc, EPA and University of Galway project
+place: Not published
+url: https://www.epa.ie/publications/research/reports/ertdi-69-fay-report-for-web.pdf
+group: Main archive
+areas:
+- Ireland
+periods:
+- from: 1995
+  to: 1996
+  label: South-east survey
+- from: 2003
+  to: 2005
+  label: Rest of the country
+sites: Two sites in every 10 km grid square.
+samples: 1,310 dried soils. DNA was extracted from 1,005 of the 2003–05 samples.
+depth: 0–10 cm.
+kept:
+- Dried
+- Frozen
+material: Dried soils, plus nucleic acids stored at −80 °C.
+access: Terms were still being drafted when the project reported in 2007. The report described
+  access to the DNA archive as severely limited, because thawing risks losing material.
+contact:
+  name: Teagasc Johnstown Castle
+  email: david.wall@teagasc.ie
+  note: Dr David Wall was the published soils contact in 2021. The archive's own contact has
+    not been confirmed.
+linked:
+- text: National Soils Database, EPA catalogue
+  url: https://gis.epa.ie/geonetwork/srv/api/records/c67bfab5-733f-4e6a-b60e-3cf037b5729a
+sources:
+- text: Towards a National Soil Database, EPA report (2007)
+  url: https://www.epa.ie/publications/research/reports/ertdi-69-fay-report-for-web.pdf
+- text: Soil Geochemical Atlas of Ireland (PDF)
+  url: https://teagasc.ie/wp-content/uploads/media/website/publications/2011/Soil_Geochemical_AtlasofIreland.pdf
+- text: Teagasc soil research infrastructure (2021)
+  url: https://teagasc.ie/wp-content/uploads/media/website/publications/2021/TR_Summer2021_SoilInfrastructure.pdf
+checked: '2026-12-26'
+status: Published source
+---

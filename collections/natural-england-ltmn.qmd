@@ -1,0 +1,41 @@
+---
+title: Long Term Monitoring Network soils
+description: Small frozen soil samples from protected sites across England, kept for future
+  biological analysis.
+holder: Natural England
+place: University of Sheffield and James Hutton Institute
+url: https://publications.naturalengland.org.uk/category/5179537584816128
+group: Specialist collection
+areas:
+- England
+periods:
+- from: 2013
+  to: 2023
+  label: Frozen since 2013; end date approximate
+dates_note: Soils have been sampled since 2011 and frozen since 2013. Survey data run to 2023.
+sites: 37 sites, with five sampling points at each.
+samples: '280 frozen samples listed in a tender: 235 at Sheffield and 45 at the James Hutton
+  Institute.'
+kept:
+- Frozen
+material: 5 ml tubes, about half full of soil sieved to 2 mm.
+access: No published procedure was found. The tender said longer-term storage was still to
+  be discussed.
+contact:
+  name: Natural England Enquiry Service
+  email: enquiries@naturalengland.org.uk
+  phone: 0300 060 3900
+linked:
+- text: Long Term Monitoring Network soils data, 2011–23
+  url: https://publications.naturalengland.org.uk/publication/5143675349237760
+sources:
+- text: Soil metabarcoding tender document
+  url: https://www.find-tender.service.gov.uk/Notice/Attachment/A-8543
+- text: Long Term Monitoring Network soils data
+  url: https://publications.naturalengland.org.uk/publication/5143675349237760
+- text: Soil baseline information note EIN024
+  url: https://publications.naturalengland.org.uk/file/6055672004739072
+checked: '2026-12-26'
+status: Published source
+notes: A project ending in March 2026 may have used some of these samples. Confirm what remains.
+---

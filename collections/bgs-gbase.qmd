@@ -1,0 +1,45 @@
+---
+title: G-BASE soils
+description: Rural and urban soils from the national geochemical survey, including deeper
+  soils that were stored without full analysis.
+holder: British Geological Survey
+place: National Geoscience Data Centre, Keyworth
+url: https://www.bgs.ac.uk/geology-projects/applied-geochemistry/g-base/
+group: Main archive
+areas:
+- England
+- Scotland
+- Wales
+periods:
+- from: 1986
+  to: 2014
+  label: Regional and urban soil sampling
+sites: About one rural site per 2 km², and four urban samples per km². Urban sampling began
+  in 1991.
+samples: No total is published for stored soils.
+depth: 5–20 cm and 35–50 cm for rural soils.
+kept:
+- Dried
+material: Topsoil was analysed on the <2 mm fraction. Deeper soils were stored without the
+  same analysis.
+access: Archived samples can be requested for further tests and analyses. Ask BGS Enquiries
+  for the current procedure and charges.
+contact:
+  name: BGS Enquiries
+  email: enquiries@bgs.ac.uk
+  phone: 0115 936 3143
+linked:
+- text: G-BASE shallow soil samples
+  url: https://www.data.gov.uk/dataset/ea5fa1d3-8d23-4912-b281-a6b3a97d8946/g-base-shallow-soil-samples
+- text: UK topsoil geochemistry
+  url: https://www.bgs.ac.uk/datasets/uk-topsoil-geochemistry/
+sources:
+- text: G-BASE, British Geological Survey
+  url: https://www.bgs.ac.uk/geology-projects/applied-geochemistry/g-base/
+- text: G-BASE samples and analyses, data.gov.uk
+  url: https://ckan.publishing.service.gov.uk/dataset/ffc86fe5-9e7f-47ae-823a-1d3b945e636d
+checked: '2026-12-26'
+status: Published source
+notes: The survey began in northern Scotland in the late 1960s, before soils were routinely
+  collected. Check coverage for Scotland before planning work.
+---

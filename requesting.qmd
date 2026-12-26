@@ -1,0 +1,30 @@
+---
+title: "Requesting samples"
+description: "What archives usually need to know before they can say yes."
+---
+
+Archived soil is finite, and most tests use it up. Archives weigh each request against what will be left. Contact the archive before you write a funding bid, so that your costs and timing are realistic.
+
+## What to have ready
+
+- **Your question.** Say what you want to find out and why archived soil is needed to answer it.
+- **The samples.** Give sites, years and depths, or sample numbers if the archive has an online viewer.
+- **The amount.** Give grams per sample, and ask how much is left. Older samples are often small.
+- **The tests.** Say whether they are destructive, and how you will prepare the soil.
+- **The timing.** Say when you need the soil and when you will return anything left over.
+- **Who pays.** Expect to cover handling and transport. Some archives charge commercial users more.
+
+## What you may be asked to agree
+
+The [James Hutton Institute's access policy](https://www.hutton.ac.uk/wp-content/uploads/2024/05/NSAAccessPolicy.pdf) is the most detailed one published. It includes:
+
+- a committee review, which can take a few months
+- a material transfer agreement before any soil is sent
+- returning your data within six months of the project ending
+- showing the archive a draft at least two months before you publish.
+
+Other archives have their own terms. The [collection pages](index.qmd) list what each one has published.
+
+## Is the soil right for your test?
+
+Ask how the soil was dried, ground, sieved and stored. These steps can change what you are able to measure. Compare old and new samples using the same instrument where you can. When archived Scottish soils were reanalysed that way, an apparent fall in soil carbon turned out to come from [a change of instrument](https://lunzhub.com/wp/wp-content/uploads/2026/04/LUNZ-Hub-Calldown-15-Aligning-soil-monitoring-methods-and-metrics-across-the-4-Nations.pdf).

@@ -1,0 +1,63 @@
+---
+title: UKCEH Soil Bank
+description: Dried soils and frozen cores from Countryside Survey, the Bunce Woodland Survey
+  and other national studies.
+holder: UK Centre for Ecology & Hydrology
+place: Lancaster
+url: https://www.ceh.ac.uk/our-science/research-facilities/ukceh-soil-bank
+group: Main archive
+areas:
+- England
+- Scotland
+- Wales
+periods:
+- from: 1971
+  to: 1971
+  label: Woodland Survey
+- from: 1978
+  to: 1978
+  label: Countryside Survey
+- from: 1998
+  to: 1998
+  label: Countryside Survey
+- from: 2000
+  to: 2003
+  label: Woodland Survey
+- from: 2007
+  to: 2007
+  label: Countryside Survey
+- from: 2019
+  to: 2023
+  label: Countryside Survey and Woodland Survey (2020–23)
+dates_note: Numbers of stored samples are not published for each survey year.
+samples: Over 9,000 air-dried samples and over 7,000 frozen cores.
+depth: 0–15 cm for Countryside Survey and Woodland Survey topsoils.
+kept:
+- Dried
+- Frozen
+material: Air-dried soils are kept at room temperature. Frozen cores are kept whole at −20
+  °C, and have been frozen since 2007.
+access: By application. The material is finite, so priority goes to work that adds value to
+  the public datasets. Some material is limited, including the 2007 Countryside Survey soils.
+contact:
+  name: Dr Aidan Keith
+  email: uksoilbank@ceh.ac.uk
+linked:
+- text: Environmental Information Data Centre
+  url: https://eidc.ac.uk/
+- text: Countryside Survey
+  url: https://countrysidesurvey.org.uk/
+sources:
+- text: UKCEH Soil Bank
+  url: https://www.ceh.ac.uk/our-science/research-facilities/ukceh-soil-bank
+- text: Countryside Survey soils data paper (preprint, 2026)
+  url: https://essd.copernicus.org/preprints/essd-2026-459/
+- text: Countryside Survey 2007 air-dried soil, catalogue record
+  url: https://catalogue.ceh.ac.uk/documents/f760efc8-eb32-4979-922a-39bc495f16e9
+- text: Bunce Woodland Survey soils, catalogue record
+  url: https://catalogue.ceh.ac.uk/id/b5c6e6fe-c07d-4981-9aff-db8155c8edc8
+checked: '2026-12-26'
+status: Published source
+notes: The bank also stores samples from some studies outside Britain and can offer space
+  to other long-term experiments.
+---

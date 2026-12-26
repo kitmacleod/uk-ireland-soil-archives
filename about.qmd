@@ -1,0 +1,34 @@
+---
+title: "About"
+description: "How this list was made, and how to help keep it right."
+---
+
+This site lists collections of physical soil samples from the UK and Ireland. It covers stored soil, not soil maps or datasets. It does not hold samples or handle requests.
+
+## How it was made
+
+The first version is a desk review of public web pages, reports and catalogues, made in December 2026. Holders had not been asked to check their entries. Each collection page shows its sources, its status and the date it was last checked.
+
+The status is one of three:
+
+- **Confirmed by holder:** the holder has checked the entry.
+- **Published source:** the details come from published pages or reports.
+- **Unconfirmed:** the details are a lead only.
+
+Related catalogue: the [UK Environmental Specimen Bank](https://catalogue.ceh.ac.uk/sa/documents) lists stored environmental samples of many kinds.
+
+## Send a correction
+
+[Open a correction on GitHub](https://github.com/kitmacleod/uk-ireland-soil-archives/issues/new/choose). You need a free GitHub account. Please include a source, or say if you work for the holder.
+
+## Reuse
+
+The text and data are shared under the [Creative Commons Attribution 4.0 licence](https://creativecommons.org/licenses/by/4.0/). You can [download the data as a CSV file](collections.csv).
+
+To cite this site:
+
+> UK and Ireland soil archives (2026). https://kitmacleod.github.io/uk-ireland-soil-archives
+
+## Accessibility
+
+The site aims to meet the Web Content Accessibility Guidelines 2.2 at level AA. It is set in [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/), a typeface designed for readers with low vision. If something does not work for you, please report it in the same way as a correction.

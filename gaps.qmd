@@ -1,0 +1,28 @@
+---
+title: "Gaps and leads"
+description: "Collections that may exist, but that no public source confirms."
+---
+
+If you know what happened to any of these soils, please [tell us](https://github.com/kitmacleod/uk-ireland-soil-archives/issues/new/choose).
+
+## Northern Ireland
+
+**AFBI soil surveys.** The Agri-Food and Biosciences Institute has surveyed [over 600 locations on a 5 km grid](https://www.afbini.gov.uk/article/representative-soil-sampling). Its pages do not say whether the samples were kept.
+
+**Soil Nutrient Health Scheme.** This scheme samples farmland across Northern Ireland from 2022 to 2026. A [2024 overview](https://www.sustainablesoils.org/wp/wp-content/uploads/2025/09/Overview-of-National-Soil-Monitoring-Schemes-Dec24.pdf) says that samples are frozen and dried, and that samples for the carbon strand are kept for six months. Contact: [snhs@afbini.gov.uk](mailto:snhs@afbini.gov.uk).
+
+**Tellus, Northern Ireland.** Soils were collected at [6,940 rural and 1,172 urban sites](https://nora.nerc.ac.uk/id/eprint/20227/1/IR11001.pdf). It is not clear where the leftover soil is now. Contact: [gsni@bgs.ac.uk](mailto:gsni@bgs.ac.uk).
+
+**Northern Ireland Countryside Survey.** The same 2024 overview reports dried and frozen samples. It does not say where they are.
+
+## England
+
+**England Ecosystem Survey.** Sampling began in 2023, with [about 10,000 samples in the baseline](https://www.sustainablesoils.org/wp/wp-content/uploads/2025/09/Overview-of-National-Soil-Monitoring-Schemes-Dec24.pdf). No statement about long-term storage was found.
+
+## UK
+
+**UK Soil and Herbage Pollutant Survey.** The [2007 report](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/291149/scho0607bmsv-e-e.pdf) said samples would be kept for 10 years by the National Laboratory Service and the University of Liverpool. They may have been discarded.
+
+## Not yet searched properly
+
+University, museum and archaeological collections have had only a light search. The Natural History Museum is [listed as holding samples](https://www.nationalacademies.org/read/26170/chapter/14) in an international survey, and long-running plots such as Palace Leas at Newcastle University are worth asking about.

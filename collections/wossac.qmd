@@ -1,0 +1,23 @@
+---
+title: World Soil Survey Archive and Catalogue
+description: Mostly soil maps and reports, with a collection of soil thin sections.
+holder: Cranfield University
+place: Cranfield, Bedfordshire
+url: https://www.wossac.com/
+group: Specialist collection
+areas:
+- Worldwide
+samples: 25,873 catalogued items of all kinds. Thin sections are not counted separately.
+kept:
+- Thin sections
+access: Contact the archive.
+contact:
+  name: WOSSAC
+  email: wossac@cranfield.ac.uk
+sources:
+- text: WOSSAC archive description
+  url: https://www.wossac.com/archive.cfm
+checked: '2026-12-26'
+status: Published source
+notes: UK and Irish thin sections have not been confirmed.
+---

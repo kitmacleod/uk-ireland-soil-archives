@@ -1,0 +1,28 @@
+name: Correction or new collection
+description: Fix a detail, or tell us about a soil collection that is missing.
+title: "[Collection name]: "
+body:
+  - type: input
+    id: collection
+    attributes:
+      label: Which collection?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: For a new collection, include who holds it, where the soil came from and when it was sampled.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link or reference, if there is one.
+  - type: checkboxes
+    id: holder
+    attributes:
+      label: Your role
+      options:
+        - label: I work for the organisation that holds this collection

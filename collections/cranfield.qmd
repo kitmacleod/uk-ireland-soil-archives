@@ -1,0 +1,47 @@
+---
+title: National Soil Archive, England and Wales
+description: Reference samples from the Soil Survey of England and Wales, and both rounds
+  of the National Soil Inventory.
+holder: Cranfield University
+place: Cranfield, Bedfordshire
+url: https://www.cranfield.ac.uk/centres/cranfield-environment-centre/research-groups/soil-informatics-group
+group: Main archive
+areas:
+- England
+- Wales
+periods:
+- from: 1960
+  to: 2000
+  label: Soil Survey samples (approximate dates)
+- from: 2003
+  to: 2003
+  label: National Soil Inventory resampling
+dates_note: The National Soil Inventory was sampled in 1978–83, with resampling in 1995, 1996
+  and 2003.
+sites: The National Soil Inventory sampled 5,662 sites on a 5 km grid. About 40% were resampled.
+samples: No total is published for stored samples.
+depth: 0–15 cm for the National Soil Inventory.
+kept:
+- Dried
+access: No published procedure was found. Contact Cranfield Environment Centre first.
+contact:
+  name: Cranfield Environment Centre
+  phone: 01234 752992
+  note: No archive email address is published.
+linked:
+- text: LandIS Portal, open soil data
+  url: https://portal.landis.org.uk/
+- text: Advanced soil geochemical atlas
+  url: https://www.bgs.ac.uk/geology-projects/applied-geochemistry/g-base/advanced-soil-geochemical-atlas/
+sources:
+- text: Soil Informatics Group, Cranfield University
+  url: https://www.cranfield.ac.uk/centres/cranfield-environment-centre/research-groups/soil-informatics-group
+- text: Past and future uses for the National Soil Inventory
+  url: https://www.envchemgroup.com/past-and-future-uses-for-the-national-soil-inventory-of-england-and-wales.html
+- text: Self-reported repositories, National Academies (2021)
+  url: https://www.nationalacademies.org/read/26170/chapter/14
+- text: LandIS contact page
+  url: https://www.landis.org.uk/contact/
+checked: '2026-12-26'
+status: Published source
+---

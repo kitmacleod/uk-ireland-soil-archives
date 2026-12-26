@@ -1,0 +1,41 @@
+---
+title: Tellus sample archive, Ireland
+description: Shallow and deeper soils from the national geochemical survey of Ireland, with
+  stream sediment and water.
+holder: Geological Survey Ireland
+place: Blackrock, Co. Dublin (office address)
+url: https://gsi.ie/data-and-maps/geochemistry/
+group: Main archive
+areas:
+- Ireland
+periods:
+- from: 2011
+  to: 2024
+  label: Regional and urban soil sampling
+samples: No total is published for stored soils.
+depth: 5–20 cm and 35–50 cm.
+kept:
+- Dried
+material: Available as <2 mm and <32 μm fractions. Stream sediment and filtered stream water
+  are also held.
+access: Applicants complete a request form. It asks for sample numbers, the amount needed,
+  whether the tests are destructive, and when leftover material will be returned.
+request_form: https://gsi.ie/wp-content/uploads/2026/07/Tellus_Archive_Request_Form_Jan2022.pdf
+contact:
+  name: Tellus, Geological Survey Ireland
+  email: tellus@gsi.ie
+  phone: 1800 45 55 65
+linked:
+- text: Geochemistry data, Geological Survey Ireland
+  url: https://gsi.ie/data-and-maps/geochemistry/
+sources:
+- text: Tellus archive request form (PDF)
+  url: https://gsi.ie/wp-content/uploads/2026/07/Tellus_Archive_Request_Form_Jan2022.pdf
+- text: Tellus topsoil geochemistry, data.gov.ie
+  url: https://data.gov.ie/dataset/tellus-geochemistry-topsoil
+- text: Completion of Tellus sampling, 2024
+  url: https://www.geoscience.ie/tellus-geochemical-sampling-completed-by-aurum-exploration-for-geological-survey-ireland/
+checked: '2026-12-26'
+status: Published source
+notes: Tellus soils from Northern Ireland were collected separately. See [Gaps and leads](../gaps.qmd).
+---

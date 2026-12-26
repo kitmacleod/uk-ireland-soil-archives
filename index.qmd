@@ -1,0 +1,10 @@
+---
+title: "Find soil that someone has already collected"
+description: "Physical soil samples from the UK and Ireland, held in archives you can ask. See who has what, where it came from and when it was sampled."
+pagetitle: "Collections"
+---
+
+::: {.generated table="finder"}
+:::
+
+[Download the full table as a CSV file](collections.csv)

@@ -1,0 +1,35 @@
+---
+title: GMEP and ERAMMP soils, Wales
+description: Topsoils from two rounds of Welsh Government environmental monitoring.
+holder: UK Centre for Ecology & Hydrology for the Welsh Government
+place: Not published
+group: Specialist collection
+areas:
+- Wales
+periods:
+- from: 2013
+  to: 2016
+  label: GMEP
+- from: 2021
+  to: 2024
+  label: ERAMMP
+sites: GMEP covered 300 one-kilometre squares.
+samples: No total is published for stored soils.
+depth: 0–15 cm.
+kept:
+- Dried
+- Frozen
+access: No separate procedure was found. Ask the UKCEH Soil Bank.
+contact:
+  name: UKCEH Soil Bank
+  email: uksoilbank@ceh.ac.uk
+  note: Suggested first contact, not confirmed as the holder.
+sources:
+- text: Overview of national soil monitoring schemes, December 2024
+  url: https://www.sustainablesoils.org/wp/wp-content/uploads/2025/09/Overview-of-National-Soil-Monitoring-Schemes-Dec24.pdf
+- text: GMEP topsoil properties, 2013–16
+  url: https://data-search.nerc.ac.uk/geonetwork/srv/api/records/0fa51dc6-1537-4ad6-9d06-e476c137ed09
+checked: '2026-12-26'
+status: Published source
+notes: Dried and frozen storage is reported in a 2024 overview of monitoring schemes.
+---

@@ -1,0 +1,26 @@
+---
+title: World Soil Reference Collection
+description: Soil monoliths, samples and thin sections from around the world.
+holder: ISRIC – World Soil Information
+place: Wageningen, Netherlands
+url: https://isric.org/explore/world-soil-reference-collection/
+group: Overseas archive
+areas:
+- Worldwide
+samples: 1,166 monoliths, about 8,000 soil samples and about 20,000 thin sections worldwide.
+kept:
+- Dried
+- Thin sections
+- Monoliths
+access: Sample material is available at handling cost where the research is relevant. Thin
+  sections and monoliths can be lent under agreed conditions.
+contact:
+  name: ISRIC
+  email: info@isric.org
+sources:
+- text: ISRIC collections report 2021/01 (PDF)
+  url: https://files.isric.org/public/documents/isric_report_2021_01.pdf
+checked: '2026-12-26'
+status: Published source
+notes: The report does not list UK or Irish holdings by country.
+---

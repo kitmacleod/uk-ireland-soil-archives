@@ -1,0 +1,38 @@
+---
+title: Irish Soil Information System archive
+description: Soil from each horizon of 225 described profile pits, kept in a purpose-built
+  store.
+holder: Teagasc
+place: Johnstown Castle, Co. Wexford
+url: https://gis.teagasc.ie/soils/
+group: Main archive
+areas:
+- Ireland
+periods:
+- from: 2012
+  to: 2013
+  label: Profile pits
+sites: 225 profile pits.
+samples: Not published. The store was designed for up to 4,000 samples.
+depth: By horizon, through the profile.
+kept:
+- Dried
+material: Remaining soil from each 2 kg composite sample, in sealed containers in climate-controlled
+  units.
+access: Controlled by a management committee. No current application form was found.
+contact:
+  name: Teagasc Johnstown Castle
+  email: david.wall@teagasc.ie
+  note: Dr David Wall was the published soils contact in 2021. The archive's own contact has
+    not been confirmed.
+linked:
+- text: Irish Soil Information System maps and data
+  url: https://gis.teagasc.ie/soils/
+sources:
+- text: Irish Soil Information System synthesis report (2014)
+  url: https://gis.teagasc.ie/soils/downloads/EPA_RR130_PRINT.pdf
+- text: Teagasc soil research infrastructure (2021)
+  url: https://teagasc.ie/wp-content/uploads/media/website/publications/2021/TR_Summer2021_SoilInfrastructure.pdf
+checked: '2026-12-26'
+status: Published source
+---

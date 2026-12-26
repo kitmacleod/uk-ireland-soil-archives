@@ -1,0 +1,42 @@
+---
+title: National Soils Archive, Scotland
+description: Scotland's national collection, built from the soil survey, the national inventory
+  and long-term experiments.
+holder: James Hutton Institute
+place: Aberdeen
+url: https://www.hutton.ac.uk/national-soils-archive/
+group: Main archive
+areas:
+- Scotland
+periods:
+- from: 1934
+  to: present
+  label: Soil Survey of Scotland, National Soil Inventory and experiments
+sites: National Soil Inventory of Scotland sites were sampled in 1978–87 and part resampled
+  in 2007–09.
+samples: Over 60,000 from about 15,000 locations.
+kept:
+- Dried
+- Frozen
+material: Air-dried and kept cool and dark in glass or plastic containers. A separate soil
+  DNA archive is kept at −80 °C.
+access: Open to organisations, not to individuals outside one. Applicants fill in an archive
+  withdrawal form, an access committee reviews it, and successful applicants sign a material
+  transfer agreement. Costs are set case by case, with an added fee for commercial users.
+  Data are due back within six months of a project ending.
+contact:
+  name: National Soils Archive
+  email: nationalsoilsarchive@hutton.ac.uk
+linked:
+- text: Soil data and maps, James Hutton Institute
+  url: https://www.hutton.ac.uk/soil-data-and-maps/
+sources:
+- text: National Soils Archive, James Hutton Institute
+  url: https://www.hutton.ac.uk/national-soils-archive/
+- text: Access policy (PDF)
+  url: https://www.hutton.ac.uk/wp-content/uploads/2024/05/NSAAccessPolicy.pdf
+checked: '2026-12-26'
+status: Published source
+notes: The access policy gives a lower total, over 47,000. The archive's web page is used
+  here.
+---

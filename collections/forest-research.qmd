@@ -1,0 +1,39 @@
+---
+title: BioSoil and forest monitoring soils
+description: Forest soils to 80 cm from a national grid of woodland plots, with a resurvey
+  under way.
+holder: Forest Research
+place: Not published
+url: https://www.forestresearch.gov.uk/research/integrated-forest-monitoring/
+group: Specialist collection
+areas:
+- England
+- Scotland
+- Wales
+periods:
+- from: 2006
+  to: 2006
+  label: BioSoil survey
+- from: 2021
+  to: 2026
+  label: BioSoil resurvey
+sites: 167 plots on a 16 km grid in 2006.
+samples: No total is published for stored soils.
+depth: Organic layers, then mineral soil at 0–10, 10–20, 20–40 and 40–80 cm.
+kept:
+- Dried
+access: No published procedure was found.
+contact:
+  name: Forest Research
+  note: No archive contact is published. Use the [Forest Research contact page](https://www.forestresearch.gov.uk/contact-us/).
+sources:
+- text: BioSoil project, Forest Research
+  url: https://www.forestresearch.gov.uk/research/integrated-forest-monitoring/soil-sustainability-forest-focus-biosoil-project/biosoil-project-soil-component-objectives/
+- text: Overview of national soil monitoring schemes, December 2024
+  url: https://www.sustainablesoils.org/wp/wp-content/uploads/2025/09/Overview-of-National-Soil-Monitoring-Schemes-Dec24.pdf
+checked: '2026-12-26'
+status: Published source
+notes: Dry storage is reported in a 2024 overview of monitoring schemes, which also lists
+  soils from Level I and Level II forest plots. The 2006 survey is described as covering the
+  UK. Plots in Northern Ireland have not been confirmed.
+---

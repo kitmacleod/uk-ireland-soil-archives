@@ -1,0 +1,101 @@
+/*-- scss:defaults --*/
+// Colours are named after the soils they come from. All text pairs meet WCAG AA.
+$peat: #2b1d15;      // text, footer band
+$topsoil: #5b3b27;   // rules, footer band
+$subsoil: #9a6133;   // timeline bars
+$ochre: #d8a657;     // footer band
+$chalk: #eef0ec;     // quiet panels
+$gley: #1b5a63;      // links and controls: the blue-green of waterlogged soil
+
+$font-family-sans-serif: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+$font-size-root: 18px;
+$line-height-base: 1.55;
+$body-bg: #fff;
+$body-color: $peat;
+$link-color: $gley;
+$primary: $gley;
+$headings-color: $peat;
+$headings-font-weight: 700;
+$h1-font-size: 2.3rem;
+$h2-font-size: 1.45rem;
+$h3-font-size: 1.15rem;
+$navbar-bg: #fff;
+$navbar-fg: $peat;
+$navbar-hl: $gley;
+$grid-body-width: 900px;
+
+/*-- scss:rules --*/
+
+.skip-link { position: absolute; left: -999px; top: 0; z-index: 2000; background: $peat; color: #fff; padding: .6rem 1rem; }
+.skip-link:focus { left: 0; color: #fff; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid $gley; outline-offset: 2px; box-shadow: none; }
+
+.navbar { border-bottom: 3px solid $topsoil; }
+.navbar .navbar-title { font-weight: 700; }
+.navbar .nav-link.active { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .4em; }
+
+main p, main li, main dd { max-width: 68ch; }
+main a { text-underline-offset: .15em; }
+#title-block-header .description { font-size: 1.2rem; max-width: 60ch; }
+h2 { border-bottom: 0; margin-top: 2.2rem; }
+
+// Finder
+.finder { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; background: $chalk; padding: 1rem 1.2rem 1.2rem; margin: 1.5rem 0 1rem; }
+.finder div { flex: 1 1 8rem; }
+.finder .wide { flex: 2 1 11rem; }
+.finder label { display: block; font-weight: 700; margin-bottom: .25rem; }
+.finder input, .finder select { width: 100%; min-height: 2.75rem; padding: .4rem .6rem; border: 1px solid #6d5a4e; border-radius: 3px; background: #fff; color: $peat; font: inherit; }
+.finder button { min-height: 2.75rem; padding: .4rem 1rem; border: 0; border-radius: 3px; background: $gley; color: #fff; font: inherit; }
+.finder button:hover { background: $peat; }
+.js-only { display: none; }
+.has-js .js-only { display: flex; }
+
+.records { width: 100%; border-collapse: collapse; }
+.records caption { caption-side: top; color: $peat; padding: 0 0 .5rem; }
+.records th, .records td { text-align: left; vertical-align: top; padding: .8rem .9rem .8rem 0; border-bottom: 1px solid #cfc6bf; }
+.records thead th { border-bottom: 2px solid $topsoil; vertical-align: bottom; }
+.records tbody th { font-weight: 700; width: 34%; }
+.records .holder { display: block; font-weight: 400; }
+.records .bars { width: 32%; min-width: 14rem; }
+
+.track { position: relative; display: block; height: .85rem; margin-top: .4rem; background: $chalk; }
+.track i { position: absolute; top: 0; bottom: 0; min-width: 4px; background: $subsoil; }
+.axis { position: relative; display: block; height: 1.4rem; font-weight: 400; font-size: .85rem; }
+.axis span { position: absolute; white-space: nowrap; transform: translateX(-50%); }
+.axis span:first-child { transform: none; }
+.axis span:last-child { transform: translateX(-100%); }
+
+.matrix td, .matrix thead th { text-align: center; padding-right: .3rem; }
+.matrix thead th:first-child { text-align: left; }
+
+main { overflow-wrap: anywhere; }
+// Collection records
+dl.record, .record dl { margin: 0; }
+.record dt { font-weight: 700; margin-top: .9rem; }
+.record dd { margin: 0; }
+#title-block-header .title { margin-bottom: .5rem; }
+.status + section > h2 { margin-top: 2rem; }
+.status { margin-bottom: 2rem; background: $chalk; border-left: 6px solid $subsoil; padding: .7rem 1rem; }
+.status p { margin: 0; }
+
+// The page stands on a simple soil profile: dark topsoil, paler subsoil, then parent material
+footer.ground { margin-top: 4rem; padding: 0; border: 0; background: $chalk; box-shadow: 0 0 0 100vmax $chalk; clip-path: inset(0 -100vmax); }
+.horizons span { display: block; background: var(--band); box-shadow: 0 0 0 100vmax var(--band); clip-path: inset(0 -100vmax); }
+.horizons span:nth-child(1) { height: 10px; --band: #{$peat}; }
+.horizons span:nth-child(2) { height: 20px; --band: #{$topsoil}; }
+.horizons span:nth-child(3) { height: 26px; --band: #{$subsoil}; }
+.horizons span:nth-child(4) { height: 14px; --band: #{$ochre}; }
+.ground-text { padding: 1.6rem 0 2.5rem; }
+
+@media (max-width: 700px) {
+  .records:not(.matrix) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .records:not(.matrix), .records:not(.matrix) tbody, .records:not(.matrix) tr, .records:not(.matrix) th, .records:not(.matrix) td, .records:not(.matrix) caption { display: block; width: auto; }
+  .records:not(.matrix) th, .records:not(.matrix) td { border: 0; padding: .15rem 0; }
+  .records:not(.matrix) tr { border-bottom: 1px solid #cfc6bf; padding: .9rem 0; }
+  .records:not(.matrix) tr[hidden] { display: none; }
+  .records td[data-label]::before { content: attr(data-label) ": "; font-weight: 700; }
+  .navbar .navbar-title { white-space: normal; font-size: 1rem; }
+  .navbar-brand-container, .navbar-brand { min-width: 0; white-space: normal; }
+  h1.title { font-size: 1.9rem; }
+}
+.scroll { overflow-x: auto; }
