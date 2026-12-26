@@ -80,6 +80,7 @@ dl.record, .record dl { margin: 0; }
 
 // The page stands on a simple soil profile: dark topsoil, paler subsoil, then parent material
 footer.ground { margin-top: 4rem; padding: 0; border: 0; background: $chalk; box-shadow: 0 0 0 100vmax $chalk; clip-path: inset(0 -100vmax); }
+footer.ground > div { margin: 0; }
 .horizons span { display: block; background: var(--band); box-shadow: 0 0 0 100vmax var(--band); clip-path: inset(0 -100vmax); }
 .horizons span:nth-child(1) { height: 10px; --band: #{$peat}; }
 .horizons span:nth-child(2) { height: 20px; --band: #{$topsoil}; }

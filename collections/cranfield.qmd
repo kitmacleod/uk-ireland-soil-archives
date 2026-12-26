@@ -36,8 +36,8 @@ linked:
 sources:
 - text: Soil Informatics Group, Cranfield University
   url: https://www.cranfield.ac.uk/centres/cranfield-environment-centre/research-groups/soil-informatics-group
-- text: Past and future uses for the National Soil Inventory
-  url: https://www.envchemgroup.com/past-and-future-uses-for-the-national-soil-inventory-of-england-and-wales.html
+- text: Past and future uses for the National Soil Inventory (2009, archived copy)
+  url: https://web.archive.org/web/https://www.envchemgroup.com/past-and-future-uses-for-the-national-soil-inventory-of-england-and-wales.html
 - text: Self-reported repositories, National Academies (2021)
   url: https://www.nationalacademies.org/read/26170/chapter/14
 - text: LandIS contact page

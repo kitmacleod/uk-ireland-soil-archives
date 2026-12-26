@@ -13,8 +13,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # 403 and 429 mean that a site blocks automated checks, not that the page is missing.
+      # 403, 429 and 503 usually mean that a site blocks automated checks, not that the page is missing.
+      # gsi.ie refuses connections from GitHub, so check its links by hand.
       - uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --accept 200..=299,403,429 --exclude 'github.com/kitmacleod/uk-ireland-soil-archives' --exclude 'kitmacleod.github.io' '*.qmd' 'collections/*.qmd'
+          args: --no-progress --accept 200..=299,403,429,503 --exclude 'github.com/kitmacleod/uk-ireland-soil-archives' --exclude '//gsi.ie' --exclude 'kitmacleod.github.io' '*.qmd' 'collections/*.qmd'
           fail: true
