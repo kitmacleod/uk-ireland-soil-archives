@@ -22,4 +22,6 @@ Install [Quarto](https://quarto.org/docs/get-started/) 1.8 or later, and Python 
 2. In Settings, open Pages and set the source to GitHub Actions.
 3. In Actions, run "Build and publish".
 
+The site counts visits with GoatCounter, under the code `uk-ireland-soil-archives`. The footer shows the total when "Allow adding visitor counts on your website" is on in GoatCounter settings.
+
 After that, every change to `main` publishes itself. A link check runs on the first of each month.

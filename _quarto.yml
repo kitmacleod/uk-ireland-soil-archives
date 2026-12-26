@@ -9,6 +9,7 @@ project:
   resources:
     - collections.csv
     - assets/finder.js
+    - assets/share.png
     - assets/fonts/*
 
 website:
@@ -16,6 +17,12 @@ website:
   description: "Who holds physical soil samples from the UK and Ireland, what they cover, and how to ask for them."
   site-url: https://kitmacleod.github.io/uk-ireland-soil-archives
   favicon: assets/favicon.svg
+  open-graph:
+    locale: en_GB
+    image: https://kitmacleod.github.io/uk-ireland-soil-archives/assets/share.png
+    image-alt: "UK and Ireland soil archives, above bands of brown and ochre like a soil profile"
+  twitter-card:
+    card-style: summary_large_image
   search: false
   navbar:
     title: "UK and Ireland soil archives"
@@ -33,7 +40,11 @@ website:
 
 format:
   html:
-    theme: [cosmo, assets/theme.scss]
+    theme:
+      light: [cosmo, assets/light.scss, assets/theme.scss]
+      dark: [cosmo, assets/dark.scss, assets/theme.scss]
+    respect-user-color-scheme: true
+    canonical-url: true
     lang: en-GB
     css: assets/fonts.css
     toc: false

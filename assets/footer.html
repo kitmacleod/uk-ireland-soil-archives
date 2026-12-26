@@ -3,5 +3,20 @@
   <div class="ground-text">
     <p>Text and data are shared under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Check details with the holder before planning work.</p>
     <p><a href="https://github.com/kitmacleod/uk-ireland-soil-archives/issues/new/choose">Send a correction or tell us about a collection</a></p>
+    <p><span id="visits" hidden></span>Visits are counted by <a href="https://uk-ireland-soil-archives.goatcounter.com">GoatCounter</a>, without cookies.</p>
   </div>
 </footer>
+<script data-goatcounter="https://uk-ireland-soil-archives.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
+<script>
+// Shows the total only if public visitor counts are switched on in GoatCounter.
+if (location.hostname === "kitmacleod.github.io") {
+  fetch("https://uk-ireland-soil-archives.goatcounter.com/counter/TOTAL.json")
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(d => {
+      const el = document.getElementById("visits");
+      el.textContent = `Visits so far: ${d.count}. `;
+      el.hidden = false;
+    })
+    .catch(() => {});
+}
+</script>

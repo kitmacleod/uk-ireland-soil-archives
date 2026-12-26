@@ -1,7 +1,7 @@
 ---
 title: "Find soil that someone has already collected"
 description: "Physical soil samples from the UK and Ireland, held in archives you can ask. See who has what, where it came from and when it was sampled."
-pagetitle: "Collections"
+pagetitle: "Find stored soil samples"
 ---
 
 ::: {.generated table="finder"}

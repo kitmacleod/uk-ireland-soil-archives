@@ -1,0 +1,23 @@
+/*-- scss:defaults --*/
+// Dark palette: the same soils on a page of dark peat. All text pairs meet WCAG AA.
+$page: #1e1612;
+$text: #f2ede8;
+$panel: #30251f;
+$link: #8fccd3;      // pale gley
+$on-link: #1e1612;
+$bar: #d0935a;
+$rule: #57473d;
+$strong-rule: #a87a55;
+$field: #1e1612;
+$field-border: #b09a8b;
+$bands: #4d3425, #7a4e30, #b0723f, #d8a657;
+$scheme: dark;
+
+$body-bg: $page;
+$body-color: $text;
+$link-color: $link;
+$primary: $link;
+$headings-color: $text;
+$navbar-bg: $page;
+$navbar-fg: $text;
+$navbar-hl: $link;

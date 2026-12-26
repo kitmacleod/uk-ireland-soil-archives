@@ -1,0 +1,30 @@
+/*-- scss:defaults --*/
+// Light palette. Colours are named after the soils they come from. All text pairs meet WCAG AA.
+$peat: #2b1d15;
+$topsoil: #5b3b27;
+$subsoil: #9a6133;
+$ochre: #d8a657;
+$chalk: #eef0ec;
+$gley: #1b5a63;      // the blue-green of waterlogged soil
+
+$page: #fff;
+$text: $peat;
+$panel: $chalk;
+$link: $gley;
+$on-link: #fff;      // text on buttons
+$bar: $subsoil;
+$rule: #cfc6bf;
+$strong-rule: $topsoil;
+$field: #fff;
+$field-border: #6d5a4e;
+$bands: $peat, $topsoil, $subsoil, $ochre;
+$scheme: light;
+
+$body-bg: $page;
+$body-color: $text;
+$link-color: $link;
+$primary: $link;
+$headings-color: $text;
+$navbar-bg: $page;
+$navbar-fg: $text;
+$navbar-hl: $link;
