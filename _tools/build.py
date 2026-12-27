@@ -90,14 +90,22 @@ def name_cell(r):
             f'<span class="holder">{esc(r["holder"])}</span></th>')
 
 
+def page_text(value):
+    """Every word a reader sees on a collection page, without web and email addresses."""
+    if isinstance(value, dict):
+        return [t for k, v in value.items() if k not in ("url", "email", "request_form", "status", "checked", "slug", "from", "to")
+                for t in page_text(v)]
+    if isinstance(value, list):
+        return [t for v in value for t in page_text(v)]
+    return [re.sub(r"\]\([^)]*\)", "]", str(value))]
+
+
 def finder(records):
     def options(values):
         return "".join(f"<option>{v}</option>" for v in values if any(v in r["areas"] + r["kept"] for r in records))
     rows = []
     for r in records:
-        text = " ".join([r["title"], r["holder"], r.get("place", ""), r["description"], r.get("sites", ""),
-                         r.get("notes", ""), r.get("dates_note", ""), " ".join(r["areas"]), areas(r),
-                         " ".join(p["label"] for p in r.get("periods", []))]).lower()
+        text = " ".join([areas(r), *page_text(r)]).lower()
         periods = "|".join(f"{p['from']}-{last(p)}" for p in r.get("periods", []))
         rows.append(
             f'<tr data-areas="{"|".join(r["areas"])}" data-kept="{"|".join(r["kept"])}" '
@@ -105,13 +113,15 @@ def finder(records):
             f'<td data-label="Area">{areas(r)}</td><td data-label="Kept as">{", ".join(r["kept"])}</td>'
             f'<td class="bars" data-label="Sampled">{years(r)}{track(r)}</td></tr>')
     return f"""<form id="finder" class="finder js-only" aria-label="Filter collections">
-<div class="wide"><label for="q">Search</label><input id="q" name="q" type="search" autocomplete="off"></div>
+<div class="wide"><label for="q">Filter by archive, place or topic</label>
+<input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" aria-describedby="q-hint">
+<p id="q-hint">For example: Rothamsted, Aberdeen, woodland or DNA. The list below changes as you type.</p>
+<p id="count" role="status"></p></div>
 <div><label for="area">Area</label><select id="area" name="area"><option value="">Any area</option>{options(AREAS)}</select></div>
 <div><label for="kept">Kept as</label><select id="kept" name="kept"><option value="">Any form</option>{options(KEPT)}</select></div>
 <div><label for="year">Sampled in year</label><input id="year" name="year" inputmode="numeric" maxlength="4" autocomplete="off"></div>
 <button type="reset">Clear filters</button>
 </form>
-<p id="count" role="status"></p>
 <table id="collections" class="records">
 <caption class="visually-hidden">Soil collections, with area, storage and sampling years</caption>
 <thead><tr><th scope="col">Collection and holder</th><th scope="col">Area</th><th scope="col">Kept as</th><th scope="col" class="bars">Sampling years{axis()}</th></tr></thead>
